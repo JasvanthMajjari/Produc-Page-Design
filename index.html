@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+      <head>
+            <meta charset="UTF-8">
+            <meta name="viewport" content="width=device-width, initial-scale=1.0">
+            <title>Product Page Design</title>
+            <link rel="stylesheet" href="./src/style.css">
+            <link rel="shortcut icon" href="./public/images/favicon.ico">
+      </head>
+      <body>
+            <div class="container">
+                  <div class="product">
+                        <div class="gallery">
+                              <img src="./public/images/p1.png" id="product-img">
+                              <div class="controls">
+                                    <span class="btn active"></span>
+                                    <span class="btn"></span>
+                                    <span class="btn"></span> 
+                              </div>
+                        </div>
+                        <div class="product-details">
+                              <h1> Men Blazer</h1>
+                              <h2><s>$70.00</s> <b>&nbsp; $ 59.00</b></h2>
+                              <h3>30% OFF</h3>
+                              <p>A sleek black suit tailored for elegance and confidence, featuring a bold monochrome style with refined details.
+                                    Perfect for weddings, parties, and formal occasions, it exudes timeless sophistication and modern charm.</p>
+
+                              <form>
+                                    <div class="size-select">
+                                          <p>Size</p>
+                                          <label  for="small">
+                                                <input type="radio" name="size" id="small">
+                                                <span>S</span>
+                                          </label>
+                                          <label  for="medium">
+                                                <input type="radio" name="size" id="medium">
+                                                <span>M</span>
+                                          </label>
+                                          <label  for="large">
+                                                <input type="radio" name="size" id="large">
+                                                <span>L</span>
+                                          </label>
+                                          <label  for="x-large">
+                                                <input type="radio" name="size" id="x-large">
+                                                <span>XL</span>
+                                          </label>
+                                    </div>
+
+                                    <div class="color-select">
+                                          <p>Color</p>
+                                          <label for="green">
+                                                <input type="radio" name="color" id="green">
+                                                <span class="color-1"></span>
+                                          </label>
+                                           <label for="gray">
+                                                <input type="radio" name="color" id="gray">
+                                                <span class="color-2"></span>
+                                          </label>
+                                           <label for="white">
+                                                <input type="radio" name="color" id="white">
+                                                <span class="color-3"></span>
+                                          </label>
+                                           <label for="maroon">
+                                                <input type="radio" name="color" id="maroon">
+                                                <span class="color-4"></span>
+                                          </label>
+                                    </div>
+
+                                    <div class="quantity">
+                                          <p>Quantity</p>
+                                          <input type="number" value="1">
+                                    </div>
+                                    <button>Buy Now</button>
+                              </form>
+                        </div>
+                  </div>
+            </div>
+
+            <script src="./src/script.js"></script>
+      </body>
+</html>
+
+
+
